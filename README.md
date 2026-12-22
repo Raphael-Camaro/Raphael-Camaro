@@ -2,6 +2,12 @@
   <img src="assets/capa.png" alt="Raphael Camaro: Copilot Studio, Power Apps e Power Platform" width="100%">
 </p>
 
+[![Site](https://img.shields.io/badge/site-camarotecnologia.com-111111?style=for-the-badge)](https://www.camarotecnologia.com)
+[![LinkedIn](https://img.shields.io/badge/linkedin-Raphael%20Camaro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raphael-camaro-powerplatform)
+[![Zap do comercial](https://img.shields.io/badge/Zap-(11)%2091944--0800-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511919440800)
+[![E-mail do comercial](https://img.shields.io/badge/e--mail-comercial%40camarotecnologia.com-555555?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:comercial@camarotecnologia.com)
+[![YouTube](https://img.shields.io/badge/youtube-Camaro%20Tecnologia-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@camarotecnologia)
+
 # Fala aí, camarada!
 
 Aqui é o Raphael Camaro, consultor de Copilot Studio e Power Platform e fundador da [Camaro Tecnologia](https://www.camarotecnologia.com), Microsoft Solutions Partner de Salto, no interior de São Paulo.
@@ -29,6 +35,7 @@ Tudo que eu construo ao vivo fica aqui com o código-fonte aberto. É só baixar
 | Projeto | O que é | Repositório | Download |
 |---|---|---|---|
 | Agente de Compras | Lê a proposta do fornecedor em PDF, confirma os dados com o usuário e gera a solicitação de compra em Word. Vem com solution, código-fonte, template e guia de instalação. | [Abrir](https://github.com/Raphael-Camaro/agente-de-compras-copilot-studio) | [Baixar a solution](https://github.com/Raphael-Camaro/agente-de-compras-copilot-studio/raw/main/solution/AgenteDeCompras_1_0_0_0_unmanaged.zip) |
+| Materiais dos vídeos | Checklists e guias que eu prometo nos vídeos («comenta COPILOT»), sem cadastro. | [Abrir](https://github.com/Raphael-Camaro/materiais) | [Ver a lista](https://github.com/Raphael-Camaro/materiais#dos-vídeos) |
 
 ## Semana Copilot
 
@@ -65,3 +72,15 @@ Também compartilho o que aprendo em palestras, como a da MVP Conf Regional Jund
 - [Site camarotecnologia.com](https://www.camarotecnologia.com)
 
 Abração!
+
+## Fale com a gente
+
+Quer isso rodando na sua empresa? A Camaro Tecnologia é Microsoft Solutions Partner em Copilot Studio e Power Platform.
+
+[![Site](https://img.shields.io/badge/site-camarotecnologia.com-111111?style=for-the-badge)](https://www.camarotecnologia.com)
+[![Zap do comercial](https://img.shields.io/badge/Zap-(11)%2091944--0800-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511919440800)
+[![E-mail do comercial](https://img.shields.io/badge/e--mail-comercial%40camarotecnologia.com-555555?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:comercial@camarotecnologia.com)
+
+[![Raphael no LinkedIn](https://img.shields.io/badge/seguir-Raphael%20Camaro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raphael-camaro-powerplatform)
+[![Camaro no LinkedIn](https://img.shields.io/badge/seguir-Camaro%20Tecnologia-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/camaro-tecnologia)
+[![YouTube](https://img.shields.io/badge/inscrever--se-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@camarotecnologia)
